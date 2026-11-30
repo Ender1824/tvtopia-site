@@ -1,27 +1,238 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>TVtopia · Your library, as cable TV</title><meta name="description" content="TVtopia turns your Plex or Jellyfin library into a lineup of early-2000s cable channels with a scrolling program guide. For Apple TV."><meta name="theme-color" content="#0b0f1e">
-<link rel="stylesheet" href="/style.css"><link rel="icon" href="/img/icon.png"><link rel="apple-touch-icon" href="/img/apple-touch-icon.png"><meta property="og:image" content="https://tvtopia.kportal.net/img/social.png"></head>
-<body><div class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><main>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TVtopia — Your library, back on cable</title>
+<meta name="description" content="TVtopia turns your Plex or Jellyfin library into a lineup of cable channels, with a scrolling program guide and an authentic tube-TV picture. For Apple TV.">
+<meta name="theme-color" content="#05070d">
+<meta property="og:title" content="TVtopia — Your library, back on cable">
+<meta property="og:description" content="Your Plex or Jellyfin library as a lineup of cable channels, with a program guide and a real tube-TV look. For Apple TV.">
+<meta property="og:image" content="https://tvtopia.kportal.net/img/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/img/mark.png" alt="">TVtopia</a>
+    <nav aria-label="Main">
+      <a href="#how" class="hide-s">How it works</a>
+      <a href="#features" class="hide-s">Features</a>
+      <a href="/support/">Support</a>
+      <a href="/privacy/">Privacy</a>
+    </nav>
+    <span class="pill">Coming soon</span>
+  </div>
+</header>
+
+<main>
 <section class="hero">
-<img class="icon" src="/img/icon.png" alt="TVtopia icon: color bars on an old television">
-<h1>TVtopia</h1>
-<p class="tag">Your movies and shows, back on cable.</p>
-<a class="badge" href="#">Coming soon to Apple TV</a>
+  <div class="wrap">
+    <div>
+      <div class="eyebrow">For Apple TV · Plex · Jellyfin</div>
+      <h1>Your library,<br><span class="grad">back on cable.</span></h1>
+      <p class="lede">TVtopia turns your own movies and shows into a lineup of channels that are always on. Flip with the remote, land in the middle of something good, and browse what's next in a real program guide.</p>
+      <div class="btns">
+        <span class="btn primary" role="note">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.4 12.7c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 5.1c.7-.9 1.2-2.1 1.1-3.3-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.2 1.1.1 2.3-.6 3-1.5z"/></svg>
+          Coming soon to Apple TV
+        </span>
+        <a class="btn ghost" href="#how">See how it works</a>
+      </div>
+      <div class="chips"><span>No accounts</span><span>No ads</span><span>No tracking</span></div>
+    </div>
+
+    <div>
+      <div class="tv" id="tv" title="Click to change the channel">
+        <div class="screen" id="screen">
+          <img class="on" src="/img/film-bunny.jpg" alt="Big Buck Bunny playing on channel 7">
+          <img src="/img/film-dragon.jpg" alt="Sintel playing on channel 31" loading="lazy">
+          <img src="/img/weather.jpg" alt="The Weather Desk on channel 9" loading="lazy">
+          <img src="/img/watch.jpg" alt="His Girl Friday playing on channel 2" loading="lazy">
+          <img src="/img/film-squirrel.jpg" alt="Big Buck Bunny on channel 22" loading="lazy">
+          <div class="snow"></div>
+          <div class="scan"></div>
+          <div class="glare"></div>
+          <div class="osd" id="osd">07</div>
+          <div class="banner" id="banner"><b id="b-ch">07 KZAP</b><span class="t" id="b-t">Big Buck Bunny</span><span class="s" id="b-s">Open Movie Theater · 8:00–8:10</span><span class="bar" id="b-bar" style="width:42%"></span></div>
+        </div>
+      </div>
+      <p class="tv-caption">Click the TV to change the channel.</p>
+    </div>
+  </div>
 </section>
-<img class="shot" src="/img/watch.jpg" alt="A classic film playing with a CRT picture effect">
-<p>TVtopia turns your own Plex or Jellyfin library into a lineup of early-2000s cable channels. Flip through them with the remote, browse thirty hours of listings in the program guide, and land in the middle of whatever's on, just like it used to be.</p>
-<div class="grid">
-<div class="card"><h3>Real channels</h3>Saturday-morning cartoons, prime-time dramas, weekend marathons and late-night movies, programmed from your library.</div>
-<div class="card"><h3>The guide</h3>A scrolling program guide with reminders that switch you over when your show starts.</div>
-<div class="card"><h3>The tube</h3>Scanlines, shadow masks, glow and static, from a clean modern set to a well-worn CRT.</div>
-<div class="card"><h3>Your look</h3>Twelve themes, from a 90s cable box to a glossy 2000s satellite guide.</div>
-<div class="card"><h3>Your channels</h3>Turn any Plex collection into a channel of its own.</div>
-<div class="card"><h3>Private</h3>No accounts, no ads, no tracking. Your library stays between your Apple TV and your server.</div>
-</div>
-<img class="shot" src="/img/guide.jpg" alt="The program guide">
-<img class="shot" src="/img/weather.jpg" alt="The Weather Desk channel">
-<img class="shot" src="/img/menu.jpg" alt="The main menu with a live preview">
-<p class="dim">Requires Apple TV with tvOS 26 and a Plex Media Server or Jellyfin server with your own media. Includes a demo of public-domain classics.</p>
+
+<div class="works"><div class="wrap">
+  <span>Works with <strong>Plex Media Server</strong></span>
+  <span>Works with <strong>Jellyfin</strong></span>
+  <span>Includes a free <strong>demo lineup</strong>, so no server is needed to try it</span>
+</div></div>
+
+<section id="how">
+  <div class="wrap">
+    <div class="sec-head center">
+      <div class="eyebrow">How it works</div>
+      <h2>Three steps to channel surfing.</h2>
+      <p class="lede center">There's nothing to set up. TVtopia programs the channels for you, the way a network would.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>Connect your server</h3><p>Sign in to Plex with a short link code, or to Jellyfin with Quick Connect. TVtopia reads your library straight from your server.</p></div>
+      <div class="step"><div class="n">02</div><h3>We program the channels</h3><p>Morning cartoons, prime-time dramas, weekend marathons and the late movie, spread across a lineup of original networks.</p></div>
+      <div class="step"><div class="n">03</div><h3>Flip and watch</h3><p>Every channel is already mid-broadcast. Channel up, channel down, or open the guide to see what's on later.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="features">
+  <div class="wrap">
+    <div class="row">
+      <div class="copy">
+        <div class="eyebrow">The guide</div>
+        <h2>Thirty hours of listings.</h2>
+        <p>A scrolling program guide that looks like the cable boxes you remember, with a live picture in the corner. A line marks the current time, so you can see how far into each show the channels are.</p>
+        <ul class="ticks">
+          <li>Set a reminder, or have TVtopia switch for you when a show starts</li>
+          <li>Marathons, movie nights and Saturday-morning blocks</li>
+          <li>The schedule is the same every time you tune in. What's on is really on.</li>
+        </ul>
+      </div>
+      <img class="shot" src="/img/guide.jpg" alt="TVtopia's program guide with a line at the current time" loading="lazy">
+    </div>
+
+    <div class="row flip">
+      <div class="copy">
+        <div class="eyebrow">The picture</div>
+        <h2>The glow of a tube TV.</h2>
+        <p>Scanlines, phosphor masks, bloom, color bleed and a little static, modeled on the shaders retro-gaming fans use. Start from a preset and adjust each effect, from a sharp studio monitor to a well-worn living-room set.</p>
+        <ul class="ticks">
+          <li>Presets from a clean modern TV to a third-generation VHS tape</li>
+          <li>Static and a soft hiss when you change channels</li>
+          <li>Turn it all off for a clean, modern picture</li>
+        </ul>
+      </div>
+      <img class="shot" src="/img/setup.jpg" alt="Picture settings with a live preview" loading="lazy">
+    </div>
+
+    <div class="row">
+      <div class="copy">
+        <div class="eyebrow">Channel 9</div>
+        <h2>The Weather Desk.</h2>
+        <p>Your local forecast, around the clock. It shows current conditions, the next twelve hours and five days, in the style of a 2000s weather channel.</p>
+        <p class="muted">Pick your city in Setup. TVtopia never uses your Apple TV's location.</p>
+      </div>
+      <img class="shot" src="/img/weather.jpg" alt="The Weather Desk showing current conditions" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head center">
+      <div class="eyebrow">Twelve looks</div>
+      <h2>Pick your cable box.</h2>
+      <p class="lede center">From a 90s set-top box to a glossy satellite guide. Change the theme and the whole app re-skins instantly.</p>
+    </div>
+    <div class="gallery">
+      <figure><img class="shot" src="/img/theme-cable.jpg" alt="Cable Box '02 theme" loading="lazy"><figcaption><b>Cable Box '02</b>Navy tiles and a gold highlight</figcaption></figure>
+      <figure><img class="shot" src="/img/theme-aero.jpg" alt="Aero theme" loading="lazy"><figcaption><b>Aero</b>Glossy sky, bubbles and grass</figcaption></figure>
+      <figure><img class="shot" src="/img/theme-satellite.jpg" alt="Satellite HD theme" loading="lazy"><figcaption><b>Satellite HD</b>A 2010s satellite guide</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <div class="sec-head center">
+      <div class="eyebrow">Everything else</div>
+      <h2>Made for the couch.</h2>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="m8 3 4 4 4-4"/></svg></div><h3>A full lineup</h3><p>Twenty-two original parody networks, from a hometown station to premium movie channels, each with its own schedule.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h10"/><path d="m17 16 2 2 3-4"/></svg></div><h3>Your own channels</h3><p>Turn any Plex collection or Jellyfin box set into a channel of its own: a franchise, a holiday, your favorites.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 15h4M13 15h4M7 11h10"/></svg></div><h3>Captions &amp; languages</h3><p>Subtitles follow your Apple TV setting. Switch audio and subtitle tracks right from the remote.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>Parental PIN</h3><p>Set a rating limit for every channel and lock it behind a four-digit PIN.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="6" rx="1.5"/><rect x="2" y="13" width="9" height="7" rx="1.5"/><rect x="13" y="13" width="9" height="7" rx="1.5"/></svg></div><h3>Top Shelf</h3><p>See what's on now right from the Apple TV Home Screen, and jump straight to a channel.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><h3>Quick channel changes</h3><p>The channels above and below stay warmed up, so flipping takes a split second.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="band">
+      <div class="eyebrow">Private by design</div>
+      <h2>Your library stays between your TV and your server.</h2>
+      <p>TVtopia has no accounts, no ads and no analytics. It talks directly to your own Plex or Jellyfin server, and its settings stay on your Apple TV.</p>
+      <div class="chips"><span>Nothing collected</span><span>Nothing sold</span><span>Nothing tracked</span></div>
+      <p style="margin-top:26px"><a href="/privacy/">Read the privacy policy →</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head center"><div class="eyebrow">Questions</div><h2>Good to know.</h2></div>
+    <div class="faq">
+      <details><summary>What do I need?</summary><p>An Apple TV with tvOS 26 or later, and a Plex Media Server or Jellyfin server with your own movies and shows. No server yet? The built-in demo plays a lineup of public-domain classics and open movies.</p></details>
+      <details><summary>Does it use my server's bandwidth?</summary><p>TVtopia plays from your server like any other app. To make channel changes instant, it keeps the neighboring channels ready, using up to three streams. Turn off Quick Tune in Setup to use just one.</p></details>
+      <details><summary>Can I pause or rewind?</summary><p>No, it's live TV. Play/Pause shows what's on. If you don't want to miss something, set a reminder in the guide.</p></details>
+      <details><summary>Are the channels real networks?</summary><p>No. Every network in TVtopia is an original parody, programmed only from your own library.</p></details>
+      <details><summary>How much will it cost?</summary><p>TVtopia will be free to download, with an optional one-time upgrade. Pricing will be announced at launch.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap">
+    <div class="eyebrow">Coming soon</div>
+    <h2 style="margin:14px 0 18px">Stay tuned.</h2>
+    <p class="lede center">TVtopia is coming to the App Store for Apple TV.</p>
+    <div class="btns"><a class="btn ghost" href="/support/">Questions? Visit support</a></div>
+  </div>
+</section>
 </main>
-<footer><a href="/">TVtopia</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><br>TVtopia is not affiliated with Plex, Jellyfin or any television network. Channel names are original parodies.</footer></body></html>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/img/mark.png" alt="">TVtopia</a>
+    <nav aria-label="Footer"><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="mailto:universe@kportal.net">Contact</a></nav>
+    <p class="fine">TVtopia is not affiliated with Plex, Jellyfin, Apple or any television network. Channel names are original parodies. Apple TV is a trademark of Apple Inc.<br>
+    Film frames: <em>Big Buck Bunny</em> and <em>Sintel</em> © Blender Foundation (blender.org), CC BY 3.0. <em>His Girl Friday</em> (1940) is in the public domain, via the Internet Archive.</p>
+  </div>
+</footer>
+
+<script>
+(() => {
+  const channels = [
+    { ch: "07", call: "KZAP", t: "Big Buck Bunny", s: "Open Movie Theater · 8:00–8:10", p: 42 },
+    { ch: "31", call: "STAR", t: "Sintel", s: "Starlight Channel · 8:00–8:15", p: 61 },
+    { ch: "09", call: "WDSK", t: "The Weather Desk", s: "Your Local Forecast", p: 30 },
+    { ch: "02", call: "WTVL", t: "His Girl Friday (1940)", s: "The Late Movie · 9:41–11:26", p: 72 },
+    { ch: "22", call: "KDDO", t: "Big Buck Bunny", s: "Kiddo · 8:10–8:20", p: 18 },
+  ];
+  const screen = document.getElementById("screen"), imgs = screen.querySelectorAll("img");
+  const $ = id => document.getElementById(id);
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  let i = 0, timer;
+  function show(n) {
+    i = (n + channels.length) % channels.length;
+    const c = channels[i];
+    screen.classList.add("tuning");
+    setTimeout(() => {
+      imgs.forEach((im, k) => im.classList.toggle("on", k === i));
+      $("osd").textContent = c.ch; $("b-ch").textContent = c.ch + " " + c.call;
+      $("b-t").textContent = c.t; $("b-s").textContent = c.s; $("b-bar").style.width = c.p + "%";
+      screen.classList.remove("tuning");
+    }, still ? 0 : 320);
+  }
+  function auto() { clearInterval(timer); if (!still) timer = setInterval(() => show(i + 1), 4500); }
+  document.getElementById("tv").addEventListener("click", () => { show(i + 1); auto(); });
+  auto();
+})();
+</script>
+</body>
+</html>
