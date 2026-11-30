@@ -213,3 +213,17 @@ footer .fine { grid-column: 1 / -1; font-size: 12.5px; line-height: 1.7; }
   footer .wrap { grid-template-columns: 1fr; }
   .banner .s { display: none; }
 }
+
+/* Set-top box shelf */
+.boxes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.boxcard { margin: 0; padding: 18px 18px 20px; border-radius: 18px; border: 1px solid var(--line);
+  background: radial-gradient(90% 60% at 50% 30%, rgba(88,213,255,.07), transparent 70%), linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.015));
+  transition: transform .2s, border-color .2s; }
+.boxcard:hover { transform: translateY(-3px); border-color: rgba(255,255,255,.16); }
+.boxcard img { width: 100%; aspect-ratio: 500 / 150; }
+.boxcard figcaption { margin-top: 10px; }
+.boxcard b { display: block; font-size: 15.5px; font-weight: 650; }
+.boxcard span { display: block; font-size: 13.5px; color: var(--ink-3); line-height: 1.45; margin-top: 3px; }
+.gallery-label { margin: 56px 0 18px; color: var(--ink-3); font-size: 14px; text-align: center; }
+@media (max-width: 960px) { .boxes { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 720px) { .boxes { grid-template-columns: repeat(2, 1fr); } }
