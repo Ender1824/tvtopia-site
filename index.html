@@ -52,7 +52,6 @@
         <div class="screen" id="screen">
           <img class="on" src="/img/film-bunny.jpg" alt="Big Buck Bunny playing on channel 7">
           <img src="/img/film-dragon.jpg" alt="Sintel playing on channel 31" loading="lazy">
-          <img src="/img/weather.jpg" alt="The Weather Desk on channel 9" loading="lazy">
           <img src="/img/watch.jpg" alt="His Girl Friday playing on channel 2" loading="lazy">
           <img src="/img/film-squirrel.jpg" alt="Big Buck Bunny on channel 22" loading="lazy">
           <div class="snow"></div>
@@ -118,15 +117,6 @@
       <img class="shot" src="/img/setup.jpg" alt="Picture settings with a live preview" loading="lazy">
     </div>
 
-    <div class="row">
-      <div class="copy">
-        <div class="eyebrow">Channel 9</div>
-        <h2>The Weather Desk.</h2>
-        <p>Your local forecast, around the clock. It shows current conditions, the next twelve hours and five days, in the style of a 2000s weather channel.</p>
-        <p class="muted">Pick your city in Setup. TVtopia never uses your Apple TV's location.</p>
-      </div>
-      <img class="shot" src="/img/weather.jpg" alt="The Weather Desk showing current conditions" loading="lazy">
-    </div>
   </div>
 </section>
 
@@ -193,7 +183,6 @@
         <li class="chan more"><span class="num">06</span><span class="who"><b>Box Score</b><i>BXSC · Every Game, Every Day.</i></span><em class="tier">Expanded</em></li>
         <li class="chan core"><span class="num">07</span><span class="who"><b>Z-7</b><i>KZAP · Z-7: We&#x27;re On!</i></span></li>
         <li class="chan more"><span class="num">08</span><span class="who"><b>The Kitchen Table</b><i>KTCH · Cooking Up Something Good.</i></span><em class="tier">Expanded</em></li>
-        <li class="chan weather"><span class="num">09</span><span class="who"><b>The Weather Desk</b><i>WDSK · Your Forecast, Around the Clock</i></span><em class="tier wx">Optional</em></li>
         <li class="chan more"><span class="num">10</span><span class="who"><b>Window Seat</b><i>SEAT · Go Somewhere. Stay Home.</i></span><em class="tier">Expanded</em></li>
         <li class="chan more"><span class="num">11</span><span class="who"><b>Independent 11</b><i>IN11 · Independent and Proud.</i></span><em class="tier">Expanded</em></li>
         <li class="chan core"><span class="num">12</span><span class="who"><b>Giggle Network</b><i>GIGL · Laughs Around the Clock.</i></span></li>
@@ -297,7 +286,7 @@
       <details><summary>Does it use my server's bandwidth?</summary><p>TVtopia plays from your server like any other app. To make channel changes instant, it keeps the neighboring channels ready, using up to three streams. Turn off Quick Tune in Setup to use just one.</p></details>
       <details><summary>Can I pause or rewind?</summary><p>No, it's live TV. Play/Pause shows what's on. If you don't want to miss something, set a reminder in the guide.</p></details>
       <details><summary>Are the channels real networks?</summary><p>No. Every network in TVtopia is fictional and original, programmed only from your own library.</p></details>
-      <details><summary>How many channels will I get?</summary><p>You choose: 12, 18, 25, 35 or all 67 networks, plus The Weather Desk and your own collection channels. A network only appears when your library has enough of its kind of thing. Holiday Hearth needs holiday movies, for example, and Anime Avenue needs anime.</p></details>
+      <details><summary>How many channels will I get?</summary><p>You choose: 12, 18, 25, 35 or all 67 networks, plus your own collection channels. A network only appears when your library has enough of its kind of thing. Holiday Hearth needs holiday movies, for example, and Anime Avenue needs anime.</p></details>
       <details><summary>How much will it cost?</summary><p>TVtopia will be free to download, with an optional one-time upgrade. Pricing will be announced at launch.</p></details>
     </div>
   </div>
@@ -327,7 +316,6 @@
   const channels = [
     { ch: "07", call: "KZAP", t: "Big Buck Bunny", s: "Open Movie Theater · 8:00–8:10", p: 42 },
     { ch: "31", call: "STAR", t: "Sintel", s: "Starlight Channel · 8:00–8:15", p: 61 },
-    { ch: "09", call: "WDSK", t: "The Weather Desk", s: "Your Local Forecast", p: 30 },
     { ch: "02", call: "WTVL", t: "His Girl Friday (1940)", s: "The Late Movie · 9:41–11:26", p: 72 },
     { ch: "22", call: "KDDO", t: "Big Buck Bunny", s: "Kiddo · 8:10–8:20", p: 18 },
   ];
