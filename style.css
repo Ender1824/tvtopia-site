@@ -245,3 +245,10 @@ footer .fine { grid-column: 1 / -1; font-size: 12.5px; line-height: 1.7; }
 .chan .tier.wx { color: var(--cyan); }
 @media (max-width: 960px) { .lineup { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) { .lineup { grid-template-columns: 1fr; } }
+
+/* iPhone and iPad */
+.handhelds { display: flex; align-items: flex-end; justify-content: center; gap: 20px; }
+.handhelds img { display: block; height: auto; min-width: 0; border: 1px solid var(--line); border-radius: 22px; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+.handhelds img:first-child { width: 60%; }
+.handhelds img:last-child { width: 30%; }
+@media (max-width: 640px) { .handhelds { gap: 12px; } .handhelds img { border-radius: 14px; } }
