@@ -141,6 +141,7 @@ section { padding: 110px 0; }
 /* Theme gallery */
 .gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 .gallery figure { margin: 0; }
+.gallery .shot { aspect-ratio: 1600 / 636; object-fit: cover; object-position: top; }
 .gallery figcaption { margin-top: 12px; font-size: 14px; color: var(--ink-3); }
 .gallery figcaption b { color: var(--ink); font-weight: 600; margin-right: 6px; }
 
@@ -245,3 +246,11 @@ footer .fine { grid-column: 1 / -1; font-size: 12.5px; line-height: 1.7; }
 .chan .tier.wx { color: var(--cyan); }
 @media (max-width: 960px) { .lineup { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) { .lineup { grid-template-columns: 1fr; } }
+
+/* iPhone and iPad */
+.handhelds { display: flex; align-items: flex-end; justify-content: center; gap: 20px; }
+.handhelds img { display: block; height: auto; min-width: 0; border: 1px solid var(--line); border-radius: 22px; box-shadow: 0 24px 60px rgba(0,0,0,.45); }
+.handhelds img:first-child { width: 60%; }
+.handhelds img:last-child { width: 30%; }
+@media (max-width: 640px) { .handhelds { gap: 12px; } .handhelds img { border-radius: 14px; } }
+@media (min-width: 641px) { .tiles.two { grid-template-columns: 1fr 1fr; } }

@@ -22,7 +22,7 @@
  "@type": "SoftwareApplication",
  "@id": "https://tvtopia.kportal.net/#app",
  "name": "TVtopia",
- "description": "TVtopia turns the movies and shows on your own Plex or Jellyfin server into TV channels with a program guide.",
+ "description": "TVtopia turns the movies and shows on your own Plex, Jellyfin or Emby server into TV channels with a program guide.",
  "applicationCategory": "EntertainmentApplication",
  "operatingSystem": "tvOS 26 or later, iOS 26 or later, iPadOS 26 or later",
  "url": "https://tvtopia.kportal.net/",
@@ -89,7 +89,7 @@
 <ul>
   <li><strong>Use a separate Jellyfin user.</strong> TVtopia can only see the libraries its Jellyfin user can see. Make a user without your home videos, for example, and they'll never turn up on a channel.</li>
   <li><strong>Check the genres.</strong> Most channels look for a genre. The Saddle Channel wants at least five Western movies or episodes, and Anime Avenue wants five of Anime. An episode's own genres count first. If it has none, TVtopia uses the ones on its series.</li>
-  <li><strong>Turn box sets into channels.</strong> They start out Off. Go to <strong>Setup › Collection Channels</strong>, turn on the ones you want, and give them a name and a number.</li>
+  <li><strong>Turn box sets into channels.</strong> They start out Off. Go to <strong>Setup › Channels › Collection Channels</strong>, turn on the ones you want, and give them a name and a number.</li>
   <li><strong>Use your playlists.</strong> The channel builder can use Jellyfin playlists, shows and genres, with time blocks such as cartoons on Saturdays from 8 to 11 AM.</li>
 </ul>
 
@@ -103,23 +103,23 @@
     <tr><th scope="row">Any file with subtitles picked in the quick menu</th><td>Jellyfin converts it, because the subtitles are drawn into the picture.</td></tr>
   </tbody>
 </table>
-<p>TVtopia also keeps the channels above and below ready, so your server may have three videos going at once. If that's too much for it, turn off <strong>Preload Nearby Channels</strong> in Setup.</p>
+<p>TVtopia also keeps the channels above and below ready, so your server may have three videos going at once. If that's too much for it, turn off <strong>Preload Nearby Channels</strong> in Setup › Channels.</p>
 
 <h2>What's free and what costs money</h2>
-<p>Your first month includes every feature. After that, the free version keeps 8 channels (02, 07, 12, 13, 14, 22, 23 and 24 in most libraries), one collection channel, 5 themes and every picture preset. These are one-time purchases that you can share with your family:</p>
+<p>You can try every feature free for a month. Start it in <strong>Setup › Feature Packs</strong>. Nothing is charged when it ends. After that, the free version keeps 8 channels (02, 07, 12, 13, 14, 22, 23 and 24 in most libraries), one collection channel, 5 themes, every picture preset and the All Effects Off switch. These are one-time purchases that you can share with your family:</p>
 <dl class="prices">
   <div><dt>Channels</dt><dd>$4.99</dd></div>
   <div><dt>Looks</dt><dd>$1.99</dd></div>
-  <div><dt>All Current Features (both)</dt><dd>$5.99</dd></div>
+  <div><dt>Channels &amp; Looks (both)</dt><dd>$5.99</dd></div>
 </dl>
-<p class="cap">US prices on the App Store, checked December 27, 2026.</p>
+<p class="cap">US prices, checked December 27, 2026. The App Store page still calls the $5.99 one All Current Features.</p>
 
 <h2>What it doesn't do</h2>
 <p>You can't pause or rewind, just like live TV. It doesn't bring in Jellyfin's Live TV channels, or use your music, photos or books. There's no Android, Roku or Fire TV version. If one of those matters to you, see <a href="/compare/">how similar apps compare</a>.</p>
 
 <h2>Questions about Jellyfin</h2>
 <h3>Does it change what Jellyfin says I've watched?</h3>
-<p>Only when you watch most of a program through to its end. Then it's marked as played. Programs you flip past stay as they were. You can turn this off with <strong>Watch History on Server</strong> in Setup.</p>
+<p>Only when you watch most of a program through to its end. Then it's marked as played. Programs you flip past stay as they were. You can turn this off with <strong>Watch History on Server</strong> in Setup › Playback.</p>
 <h3>Can each person have a profile?</h3>
 <p>Not with Jellyfin. TVtopia's profiles come from Plex Home. With Jellyfin, it uses the user you sign in with.</p>
 <h3>Does TVtopia send my library anywhere?</h3>
@@ -131,7 +131,7 @@
   <div class="wrap">
     <a class="brand" href="/"><img src="/img/mark.png" alt="">TVtopia</a>
     <nav aria-label="Footer"><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="mailto:universe@kportal.net">Contact</a></nav>
-    <p class="fine">TVtopia is not affiliated with Jellyfin, Apple or any television network. Jellyfin is a trademark of its owner. Channel names are fictional. Page checked against TVtopia 1.0.2 on December 27, 2026.</p>
+    <p class="fine">TVtopia is not affiliated with Jellyfin, Apple or any television network. Jellyfin is a trademark of its owner. Channel names are fictional. Page checked against TVtopia 1.0.4 on December 27, 2026.</p>
   </div>
 </footer>
 </body>
