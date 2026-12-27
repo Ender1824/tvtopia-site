@@ -1,0 +1,30 @@
+/* Pages about using TVtopia with a server (/plex/) */
+.howto .wrap { max-width: 860px; }
+.howto h1 { max-width: 13em; margin: 0 0 18px; text-wrap: balance; }
+.howto .lede { margin: 0; }
+.howto .shot { width: 100%; height: auto; margin-top: 44px; }
+.howto .cap { font-size: 14px; color: var(--ink-2); margin: 12px 0 0; }
+.howto h2 { margin-top: 64px; }
+.howto li::marker { color: var(--gold); }
+.facts, .prices { margin: 36px 0 0; border-top: 1px solid var(--line); }
+.facts div { display: grid; grid-template-columns: 9em 1fr; gap: 20px; padding: 16px 0; border-bottom: 1px solid var(--line); }
+.facts dt, .prices dt { font-weight: 650; color: var(--ink); }
+.facts dd, .prices dd { margin: 0; color: var(--ink-2); }
+.prices { margin-top: 20px; }
+.prices div { display: flex; justify-content: space-between; gap: 20px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.prices dd { color: var(--ink); font-variant-numeric: tabular-nums; }
+.howto table { width: 100%; border-collapse: collapse; margin: 24px 0; font-size: 16px; line-height: 1.4; }
+.howto th, .howto td { text-align: left; vertical-align: top; padding: 12px 16px 12px 0; border-bottom: 1px solid var(--line); }
+.howto thead th { color: var(--ink-2); font-size: 14px; font-weight: 600; }
+.howto tbody th { font-weight: 600; }
+.howto td { color: var(--ink-2); }
+.howto .n { text-align: right; padding-right: 0; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.howto .num { display: inline-block; min-width: 1.9em; color: var(--osd); font-family: var(--mono); font-weight: 700; }
+.howto a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+@media (max-width: 640px) {
+  .howto { padding-top: 44px; }
+  .facts div { grid-template-columns: 1fr; gap: 2px; }
+  .howto table { font-size: 15px; }
+  .howto th, .howto td { padding-right: 12px; }
+  .howto .num { display: block; }
+}
