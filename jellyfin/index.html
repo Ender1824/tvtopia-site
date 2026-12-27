@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TV channels for Jellyfin on Apple TV, iPhone and iPad · TVtopia</title>
+<meta name="description" content="TVtopia turns your own Jellyfin library into live-style TV channels with a program guide, on Apple TV, iPhone and iPad. Free to download, with no subscription.">
+<link rel="canonical" href="https://tvtopia.kportal.net/jellyfin/">
+<meta name="theme-color" content="#05070d">
+<meta property="og:title" content="Turn your Jellyfin library into TV channels">
+<meta property="og:description" content="TVtopia turns your own Jellyfin library into live-style TV channels with a program guide, on Apple TV, iPhone and iPad. Free to download, with no subscription.">
+<meta property="og:url" content="https://tvtopia.kportal.net/jellyfin/">
+<meta property="og:image" content="https://tvtopia.kportal.net/img/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/img/favicon.png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/guide-pages.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "@id": "https://tvtopia.kportal.net/#app",
+ "name": "TVtopia",
+ "description": "TVtopia turns the movies and shows on your own Plex or Jellyfin server into TV channels with a program guide.",
+ "applicationCategory": "EntertainmentApplication",
+ "operatingSystem": "tvOS 26 or later, iOS 26 or later, iPadOS 26 or later",
+ "url": "https://tvtopia.kportal.net/",
+ "installUrl": "https://apps.apple.com/us/app/tvtopia/id6842716236",
+ "sameAs": "https://apps.apple.com/us/app/tvtopia/id6842716236",
+ "image": "https://tvtopia.kportal.net/img/icon-square.png",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "USD",
+  "description": "Free to download. Optional one-time purchases."
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Kportal Apps",
+  "url": "https://www.apps.kportal.net/"
+ }
+}
+</script>
+</head>
+<body>
+<div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/img/mark.png" alt="">TVtopia</a>
+    <nav aria-label="Main">
+      <a href="/#features" class="hide-s">Features</a>
+      <a href="/support/">Support</a>
+      <a href="/privacy/">Privacy</a>
+    </nav>
+    <a class="pill" href="https://apps.apple.com/us/app/tvtopia/id6842716236">On the App Store</a>
+  </div>
+</header>
+<main class="doc howto"><div class="wrap">
+<h1>Turn your Jellyfin library into TV channels</h1>
+<p class="lede">TVtopia connects to your Jellyfin server and plays its movies and shows as TV channels. You flip through them with the remote and join whatever's already on.</p>
+<div class="btns"><a class="btn primary" href="https://apps.apple.com/us/app/tvtopia/id6842716236">Get TVtopia on the App Store</a></div>
+
+<img class="shot" src="/img/tv-guide-satellite.jpg" width="1600" height="900" alt="TVtopia's program guide on Apple TV in the dark Satellite HD theme, with channels down the side and time slots across the top.">
+<p class="cap">The guide in the Satellite HD '12 look, playing the built-in demo.</p>
+
+<dl class="facts">
+  <div><dt>Runs on</dt><dd>Apple TV, iPhone and iPad, with version 26 or later of tvOS, iOS or iPadOS.</dd></div>
+  <div><dt>You need</dt><dd>A Jellyfin server with movies or TV shows on it, and a user on that server. There's nothing to add to the server itself.</dd></div>
+  <div><dt>Price</dt><dd>Free to download. Every feature is free for the first month. After that you can keep the free version or buy add-ons once, from $1.99 to $5.99. There's no subscription.</dd></div>
+</dl>
+
+<h2>Connect to your server</h2>
+<ol>
+  <li>Choose Jellyfin in TVtopia and type your server's address. At home, something like <code>192.168.1.20:8096</code> or <code>myserver.local</code> works as it is.</li>
+  <li>Choose <strong>Use Quick Connect</strong>. TVtopia shows a code.</li>
+  <li>In Jellyfin on your phone or computer, open your profile, choose Quick Connect and enter the code.</li>
+</ol>
+<p>If Quick Connect is turned off on your server, sign in with your username and password. TVtopia sends the password to your server once and keeps only the sign-in key.</p>
+<h3>Connecting from outside your home</h3>
+<p>A server you reach over the internet needs an <code>https</code> address. TVtopia won't use plain <code>http</code> there, because your sign-in could be read along the way.</p>
+
+<div class="pair">
+  <figure><img class="shot" src="/img/tv-watch-tube.jpg" width="1600" height="900" alt="A black-and-white show playing full screen on Apple TV with soft tube-TV scanlines." loading="lazy"><figcaption>The tube-TV picture. You can turn it off.</figcaption></figure>
+  <figure><img class="phone-shot" src="/img/iphone-channels.jpg" width="780" height="1695" alt="TVtopia on iPhone: a black-and-white show plays at the top, above a list of channels with what is on now." loading="lazy"><figcaption>The channel list on iPhone.</figcaption></figure>
+</div>
+
+<h2>Choose what goes on the air</h2>
+<ul>
+  <li><strong>Use a separate Jellyfin user.</strong> TVtopia can only see the libraries its Jellyfin user can see. Make a user without your home videos, for example, and they'll never turn up on a channel.</li>
+  <li><strong>Check the genres.</strong> Most channels look for a genre. The Saddle Channel wants at least five Western movies or episodes, and Anime Avenue wants five of Anime. An episode's own genres count first. If it has none, TVtopia uses the ones on its series.</li>
+  <li><strong>Turn box sets into channels.</strong> They start out Off. Go to <strong>Setup › Collection Channels</strong>, turn on the ones you want, and give them a name and a number.</li>
+  <li><strong>Use your playlists.</strong> The channel builder can use Jellyfin playlists, shows and genres, with time blocks such as cartoons on Saturdays from 8 to 11 AM.</li>
+</ul>
+
+<h2>Which files play without converting</h2>
+<table class="files">
+  <thead><tr><th scope="col">Your file</th><th scope="col">What happens</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">MP4, M4V or MOV with H.264 or HEVC video</th><td>Usually plays straight from the file, with no work for the server.</td></tr>
+    <tr><th scope="row">MKV and other types</th><td>Jellyfin repackages or converts it as it plays.</td></tr>
+    <tr><th scope="row">Anything over 20 Mbps</th><td>Jellyfin converts it to fit. That includes many 4K files.</td></tr>
+    <tr><th scope="row">Any file with subtitles picked in the quick menu</th><td>Jellyfin converts it, because the subtitles are drawn into the picture.</td></tr>
+  </tbody>
+</table>
+<p>TVtopia also keeps the channels above and below ready, so your server may have three videos going at once. If that's too much for it, turn off <strong>Preload Nearby Channels</strong> in Setup.</p>
+
+<h2>What's free and what costs money</h2>
+<p>Your first month includes every feature. After that, the free version keeps 8 channels (02, 07, 12, 13, 14, 22, 23 and 24 in most libraries), one collection channel, 5 themes and every picture preset. These are one-time purchases that you can share with your family:</p>
+<dl class="prices">
+  <div><dt>Channels</dt><dd>$4.99</dd></div>
+  <div><dt>Looks</dt><dd>$1.99</dd></div>
+  <div><dt>All Current Features (both)</dt><dd>$5.99</dd></div>
+</dl>
+<p class="cap">US prices on the App Store, checked December 27, 2026.</p>
+
+<h2>What it doesn't do</h2>
+<p>You can't pause or rewind, just like live TV. It doesn't bring in Jellyfin's Live TV channels, or use your music, photos or books. There's no Android, Roku or Fire TV version. If one of those matters to you, see <a href="/compare/">how similar apps compare</a>.</p>
+
+<h2>Questions about Jellyfin</h2>
+<h3>Does it change what Jellyfin says I've watched?</h3>
+<p>Only when you watch most of a program through to its end. Then it's marked as played. Programs you flip past stay as they were. You can turn this off with <strong>Watch History on Server</strong> in Setup.</p>
+<h3>Can each person have a profile?</h3>
+<p>Not with Jellyfin. TVtopia's profiles come from Plex Home. With Jellyfin, it uses the user you sign in with.</p>
+<h3>Does TVtopia send my library anywhere?</h3>
+<p>No. It talks to your server, and there's no TVtopia account, advertising or tracking. The <a href="/privacy/">privacy policy</a> has the full list.</p>
+
+<div class="contact">Stuck on something? See <a href="/support/">support</a> or email <a href="mailto:universe@kportal.net">universe@kportal.net</a>.</div>
+</div></main>
+<footer>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="/img/mark.png" alt="">TVtopia</a>
+    <nav aria-label="Footer"><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="mailto:universe@kportal.net">Contact</a></nav>
+    <p class="fine">TVtopia is not affiliated with Jellyfin, Apple or any television network. Jellyfin is a trademark of its owner. Channel names are fictional. Page checked against TVtopia 1.0.2 on December 27, 2026.</p>
+  </div>
+</footer>
+</body>
+</html>

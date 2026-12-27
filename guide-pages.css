@@ -1,4 +1,4 @@
-/* Pages about using TVtopia with a server (/plex/) */
+/* Pages about using TVtopia with a server (/plex/, /jellyfin/, /compare/) */
 .howto .wrap { max-width: 860px; }
 .howto h1 { max-width: 13em; margin: 0 0 18px; text-wrap: balance; }
 .howto .lede { margin: 0; }
@@ -27,4 +27,25 @@
   .howto table { font-size: 15px; }
   .howto th, .howto td { padding-right: 12px; }
   .howto .num { display: block; }
+}
+
+/* Pictures side by side */
+.pair { display: grid; grid-template-columns: minmax(0, 1fr) 220px; gap: 28px; align-items: end; margin: 56px 0 0; }
+.pair figure { margin: 0; }
+.pair .shot { margin-top: 0; }
+.pair figcaption { font-size: 14px; color: var(--ink-2); margin-top: 12px; }
+.phone-shot { width: 100%; height: auto; border-radius: 26px; border: 1px solid var(--line); }
+.files th[scope="row"] { width: 45%; }
+.picks dt { color: var(--gold); }
+.picks div { grid-template-columns: 13em 1fr; }
+@media (max-width: 640px) {
+  .pair { grid-template-columns: 1fr; }
+  .pair figure:last-child { width: 230px; margin: 0 auto; }
+  .facts.picks div { grid-template-columns: 1fr; }
+  .stack thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .stack tr { display: block; padding: 16px 0; border-bottom: 1px solid var(--line); }
+  .howto .stack th, .howto .stack td { display: block; border: 0; padding: 2px 0; }
+  .howto .stack th { font-size: 18px; }
+  .howto .stack td { display: grid; grid-template-columns: 5em 1fr; gap: 10px; }
+  .howto .stack td::before { content: attr(data-l); color: var(--ink); font-weight: 600; }
 }
