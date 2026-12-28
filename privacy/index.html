@@ -27,9 +27,9 @@
 <main class="doc"><div class="wrap">
 <div class="eyebrow">Privacy</div>
 <h1>Privacy Policy</h1>
-<p class="updated">Effective December 26, 2026</p>
+<p class="updated">Effective December 30, 2026</p>
 
-<p class="summary"><strong>The short version:</strong> TVtopia has no accounts of its own, no ads, no analytics and no tracking. The developer runs no servers that receive your data. TVtopia talks to your own Plex, Jellyfin or Emby server. What it remembers stays on your Apple TV, iPhone or iPad, and, if you leave iCloud sync on, in your own iCloud account.</p>
+<p class="summary"><strong>The short version:</strong> TVtopia has no accounts of its own, no ads, no analytics and no tracking. The developer runs no servers that receive your data. TVtopia talks to your own Plex, Jellyfin or Emby server and, if you add a playlist, your IPTV provider. What it remembers stays on your Apple TV, iPhone or iPad, and, if you leave iCloud sync on, in your own iCloud account.</p>
 
 <div class="tiles">
   <div class="tile"><b>Nothing collected</b><span>No personal data, viewing history or identifiers reach us.</span></div>
@@ -42,20 +42,22 @@
 <h2>What stays on your device</h2>
 <ul>
   <li>The addresses of the media servers you sign in to and the sign-in tokens they gave TVtopia, kept in the device's Keychain. They stay on that device: they aren't synced through iCloud Keychain or restored onto another device.</li>
-  <li>Your settings: theme, picture effects, rating limit, captions and language choices, favorite and hidden channels, collection and built channels, reminders and the sleep timer.</li>
+  <li>If you add an IPTV playlist: its playlist and guide addresses, which can include your provider's sign-in, kept in the device's Keychain on that device only. TVtopia also keeps a copy of the playlist and guide on the device, so your channels open quickly. Those copies aren't included in backups.</li>
+  <li>Your settings: theme, picture effects, rating limit, captions and language choices, favorite and hidden channels, collection and built channels, reminders and the sleep timer. If you use IPTV, also its channel numbers, the channel groups you hid and your free channel; these never include an address.</li>
   <li>If you use the weather channel: the city you chose and the last forecast, so the channel can show it without asking again.</li>
   <li>A copy of your library's titles and running times (so the guide opens quickly) and where each program's end credits start.</li>
   <li>Your parental PIN, if you set one, stored only as a scrambled (hashed) value.</li>
   <li>Which TVtopia purchases or free trial you have, as reported by the App Store.</li>
 </ul>
-<p>Deleting the app removes what's stored in it. The Keychain may keep the server sign-ins until you sign out in TVtopia (Setup › Server) or reset the device, and anything synced to iCloud stays in your iCloud account (see below).</p>
+<p>Deleting the app removes what's stored in it. The Keychain may keep the server sign-ins until you sign out in TVtopia (Setup › Server) or reset the device. It may also keep your IPTV addresses until you remove the playlist in Setup, install TVtopia again or reset the device. Also, anything synced to iCloud stays in your iCloud account (see below).</p>
 
 <h2>iCloud sync</h2>
-<p>To keep your Apple TV, iPhone and iPad alike, TVtopia saves some settings in your own iCloud account using Apple's iCloud key-value storage: the theme and picture settings, channel choices (lineup size, collection channel numbers and names, built channels), favorite and hidden channels, captions and language choices, and, if you use the weather channel, whether it's on and the city you chose with its coordinates. It's on by default. Turn it off in Setup with <em>Sync Settings with iCloud</em>. Server sign-ins, your parental PIN and your rating limit are never synced. This data lives in your iCloud account, under Apple's terms; the developer can't see it. To remove it, turn the sync off and delete TVtopia's data in your iCloud settings, or sign out of iCloud.</p>
+<p>To keep your Apple TV, iPhone and iPad alike, TVtopia saves some settings in your own iCloud account using Apple's iCloud key-value storage: the theme and picture settings, channel choices (lineup size, collection channel numbers and names, built channels), favorite and hidden channels, captions and language choices, and, if you use the weather channel, whether it's on and the city you chose with its coordinates. It's on by default. Turn it off in Setup with <em>Sync Settings with iCloud</em>. Server sign-ins, IPTV addresses, your parental PIN and your rating limit are never synced. This data lives in your iCloud account, under Apple's terms; the developer can't see it. To remove it, turn the sync off and delete TVtopia's data in your iCloud settings, or sign out of iCloud.</p>
 
 <h2>Who TVtopia talks to</h2>
 <ul>
   <li><strong>Your own media server.</strong> TVtopia reads your library and plays from it, the same way the official Plex, Jellyfin and Emby apps do. Like those apps, it tells your server what's playing so the server can manage its streams, and asks where each program's credits start. That information goes to your server, not to us. You choose in Setup whether playing a program updates your server's watch history.</li>
+  <li><strong>Your IPTV provider</strong>, only if you add a playlist. TVtopia downloads the playlist, the guide and the channels you watch from the addresses you add and the ones inside your playlist. None of that comes to us. If a playlist, its guide or its channels use addresses that start with http://, they aren't encrypted on the way, so TVtopia asks once before using that playlist over the internet.</li>
   <li><strong>Plex (plex.tv)</strong>, only if you use Plex: to sign in, find your servers and switch Plex Home profiles. See <a href="https://www.plex.tv/about/privacy-legal/">Plex's privacy policy</a>.</li>
   <li><strong>The Internet Archive (archive.org)</strong>, only in the demo, which streams public-domain and openly licensed films from the Archive. See <a href="https://archive.org/about/terms.php">the Archive's terms</a>.</li>
   <li><strong>Weather services</strong>, only if you turn on the weather channel. The city or ZIP code you type is looked up with Apple's location service to find where it is. That place's location is then sent to Apple Weather to get the forecast (<a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>), at most once an hour and only while the channel is on screen. Nothing about your city or forecast comes to us, and TVtopia never uses your device's location.</li>
@@ -63,7 +65,7 @@
 </ul>
 
 <h2>Purchases</h2>
-<p>TVtopia is free to download. It offers a one-month free trial and one-time purchases through Apple's App Store: the <strong>Channels</strong> pack ($4.99), the <strong>Looks</strong> pack ($1.99), or <strong>Channels &amp; Looks</strong> ($5.99, both packs; Apple may still show it as All Current Features). Add-on features planned for later will be separate optional purchases. There are no subscriptions. Apple processes every purchase and tells the app only what you own; no payment information ever reaches the developer. Purchases are shared with your family through Family Sharing, and <em>Restore Purchases</em> asks Apple again for what you own.</p>
+<p>TVtopia is free to download. It offers a one-month free trial and one-time purchases through Apple's App Store: the <strong>Channels</strong> pack ($4.99), the <strong>Looks</strong> pack ($1.99), or <strong>Channels &amp; Looks</strong> ($5.99, both packs; Apple may still show it as All Current Features). The <strong>IPTV Channels</strong> pack ($2.99) is separate. Add-on features planned for later will be separate optional purchases. There are no subscriptions. Apple processes every purchase and tells the app only what you own; no payment information ever reaches the developer. Purchases are shared with your family through Family Sharing, and <em>Restore Purchases</em> asks Apple again for what you own.</p>
 
 <h2>Children</h2>
 <p>TVtopia doesn't knowingly collect information from anyone, including children under 13. A parental PIN can lock the rating limit and other settings.</p>
