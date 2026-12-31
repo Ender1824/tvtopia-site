@@ -254,3 +254,6 @@ footer .fine { grid-column: 1 / -1; font-size: 12.5px; line-height: 1.7; }
 .handhelds img:last-child { width: 30%; }
 @media (max-width: 640px) { .handhelds { gap: 12px; } .handhelds img { border-radius: 14px; } }
 @media (min-width: 641px) { .tiles.two { grid-template-columns: 1fr 1fr; } }
+
+/* Keep linked headings clear of the fixed header */
+h3[id] { scroll-margin-top: 96px; }
